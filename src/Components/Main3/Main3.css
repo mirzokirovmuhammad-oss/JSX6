@@ -1,0 +1,55 @@
+.Main3__ota {
+    padding-top: 100px;
+}
+
+.Main3__ota2 {
+    gap: 200px;
+    margin-left: 30px;
+    display: flex;
+    padding-top: 50px;
+}
+
+.Main3__box2 {
+    width: 350px;
+    height: 420px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 5px 5px 30px black;
+    text-align: center;
+}
+
+.Main3__box3 {
+    width: 350px;
+    height: 420px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 5px 5px 30px black;
+    text-align: center;
+}
+
+.Main3__box4 {
+    width: 350px;
+    height: 420px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 5px 5px 30px black;
+    text-align: center;
+}
+.Main3__text{
+    color: #FF6868;
+}
+.Main3__text2{
+    max-width: 300px;
+}
+.Main3__box{
+    padding-left: 50px;
+}
+.Main3__text3{
+    color: red;
+}
+.Main3__text4{
+    color: red;
+}
+.Main3__text5{
+    color: red;
+}

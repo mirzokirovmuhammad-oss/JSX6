@@ -1,0 +1,37 @@
+.Main4__ota{
+    justify-content: space-around;
+    padding-top: 200px;
+    display: flex;
+}
+.Main4__img{
+    width: 300px;
+}
+.Main4__text{
+    color: #FF6868;
+}
+.Main4__text2{
+    max-width: 300px;
+}
+.Main4__text3{
+    max-width: 400px;
+}
+.Main4__box3{
+    display: flex;
+   
+}
+.Main4__text4{
+    padding-left: 40px;
+}
+.Main4__box4{
+    padding-left: 170px;
+    color: gray;
+}
+.Main4__img2{
+    border-radius: 80px;
+}
+.Main4__img3{
+    border-radius: 90px;
+}
+.Main4__img4{
+    border-radius: 90px;
+}

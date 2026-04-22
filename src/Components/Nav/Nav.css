@@ -1,0 +1,25 @@
+.Nav__ota{
+    flex-wrap: wrap;
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.Nav__box{
+    display: flex;
+    gap: 100px;
+}
+.Nav__img{
+    width: 30px;
+    margin-left:  30px;
+}
+.Nav__btn{
+    width: 120px;
+    height: 40px;
+    background-color: #39DB4A;
+    border-radius: 80px;
+    border: none;
+    color: white;
+}
+.Nav__text{
+    color: #39DB4A;
+}

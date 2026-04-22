@@ -1,0 +1,58 @@
+.Main2__ota {
+    flex-wrap: wrap;
+    padding-top: 100px;
+}
+
+.Main2__box {
+    text-align: center;
+}
+
+.Main2__text {
+    color: #FF6868;
+}
+
+.Main2__box2 {
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 5px 5px 30px black;
+    text-align: center;
+}
+
+.Main2__box3 {
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 5px 5px 30px black;
+    text-align: center;
+}
+
+.Main2__cards_container {
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+}
+
+.Main2__img {
+    padding-top: 15px;
+}
+
+.Main2__box4 {
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 5px 5px 30px black;
+    text-align: center;
+}
+.Main2__box5 {
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: white;
+    box-shadow: 5px 5px 30px black;
+    text-align: center;
+}

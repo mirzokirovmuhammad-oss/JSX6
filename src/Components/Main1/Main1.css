@@ -1,0 +1,36 @@
+.Main1__ota {
+    padding-top: 100px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.Main1__img {
+    width: 450px;
+    background-color: #39DB4A;
+    border-radius: 360px;
+}
+
+.Main1__text1 {
+    max-width: 300px;
+    color: #39DB4A;
+}
+
+.Main1__text2 {
+    max-width: 300px;
+}
+
+.Main1__btn {
+    width: 120px;
+    height: 40px;
+    background-color: #39DB4A;
+    border-radius: 80px;
+    border: none;
+    color: white;
+    box-shadow: 2px 3px 2px #39DB4A;
+}
+.Main1__box2{
+    padding-top: 20px;
+    display: flex;
+    gap: 20px;
+}

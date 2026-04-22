@@ -1,0 +1,16 @@
+.Footer2__ota{
+    width: 100%;
+    height: 100px;
+    background-color: #39DB4A;
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-around;
+}
+.Footer2__box{
+    padding-top: 30px;
+    gap: 10px;
+}
+.Footer2__text{
+    padding-top: 20px;
+    color: #555555;
+}
